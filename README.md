@@ -1,33 +1,39 @@
-# Impresión F12
+# F12 Print
 
-Aplicación gratuita para imprimir **PDF, PNG y JPG** en la **Rongta F12 por USB** desde Windows. Permite reunir varios archivos en un solo trabajo, decidir qué páginas imprimir y ajustar cómo saldrán en el papel térmico.
+[Leer en español](README.es.md)
 
-**[Descargar Impresión F12 para Windows](https://github.com/RaidelRoss/impresion-f12-descargas/releases/latest)**
+Free Windows app for printing **PDF, PNG, and JPG** on the **Rongta F12 over USB**. Combine multiple files into a single print job, decide which pages to print, and adjust how they look on thermal paper.
 
-En la sección **Assets** de la versión, descarga el archivo **ImpresionF12-Setup-…-x64.exe**.
+**[Download F12 Print for Windows](https://github.com/RaidelRoss/impresion-f12-descargas/releases/latest)**
 
-![Impresión F12 con una vista previa de un documento de prueba](capturas/vista-previa.jpg)
+Under **Assets**, download **ImpresionF12-Setup-…-x64.exe**.
 
-## Requisitos
+![F12 Print showing a sample A4 document](capturas/vista-previa-en.jpg)
 
-- Windows 10 versión 2004 o posterior, o Windows 11. El instalador es para Windows de 64 bits (x64).
-- Rongta F12 conectada por USB y con papel térmico cargado. La compatibilidad comprobada es con este modelo por USB.
-- Controlador de Windows de Rongta. Busca **Controlador de impresora portátil A4 (Windows)**, que incluye la F12, en la [página del fabricante](https://www.rongtatech.com/es/driver-download/2/). En Windows, la cola de la impresora debe aparecer como **F12 Printer**.
+## Requirements
 
-El instalador incorpora el runtime de .NET y prepara Microsoft Edge WebView2 si hace falta. Para instalar WebView2 puede necesitar conexión a Internet. El instalador de Impresión F12 carece de firma digital y Windows puede mostrar un aviso de SmartScreen. Cada release incluye la suma SHA-256 del archivo.
+- Windows 10 version 2004 or later, or Windows 11, on a 64-bit PC (x64).
+- A Rongta F12 connected by USB, with thermal paper loaded.
+- The Rongta Windows driver. Find **A4 Portable Printer Driver (Windows)**, which lists the F12, on the [manufacturer's download page](https://www.rongtatech.com/driver-download/2/). The printer should appear in Windows as **F12 Printer**.
 
-## Primer trabajo
+The installer includes the .NET runtime and installs Microsoft Edge WebView2 if needed. WebView2 setup may require an internet connection. The app installer is unsigned, so Windows may show a SmartScreen warning. Each release includes a SHA-256 checksum.
 
-1. Instala el controlador y conecta la F12. Abre Impresión F12 y comprueba que la cabecera indique **Rongta F12 · USB**.
-2. Arrastra un PDF o una imagen a la ventana. Desde el panel izquierdo puedes añadir archivos, ordenar páginas, excluirlas o quitarlas.
-3. Revisa la vista previa. Desde el panel derecho puedes ajustar el papel, los márgenes, la escala, la alineación, el contraste y las marcas de corte.
-4. Pulsa **▶** para imprimir. Durante el trabajo el botón cambia a **⏸**. Vuelve a pulsar **▶** para reanudar, o pulsa **■** y confirma si quieres detenerlo.
+## Language
 
-## Al imprimir
+The app starts in English by default. Click the **gear icon** in the top bar to switch between **English** and **Español**. The app remembers your choice.
 
-- **Impresión simple.** Imprime sin el retroceso inicial, con un ritmo adaptado a la cantidad de negro de cada tramo.
-- **Remarcado por página.** Da dos pasadas por tramos. Actívalo solo cuando necesitas reforzar el negro y el papel está plano y tiene espacio para retroceder.
-- **Progreso estimado.** La línea azul aproxima el avance. Al pausar, puede seguir saliendo papel mientras termina el tramo en curso.
-- **Movimiento manual.** Con la impresora libre puedes sacar 5 mm de papel o meter 15 mm previa confirmación.
+## First print
 
-Impresión F12 es un proyecto personal e independiente de Rongta. El instalador se ofrece gratis para instalar y usar la aplicación. Los componentes de terceros se rigen por sus propias licencias, incluidas en el instalador.
+1. Install the Rongta driver, connect the printer, and open F12 Print. Look for **Rongta F12 · USB** in the top bar.
+2. Drag a PDF or image into the window. Use the left panel to add files and reorder, select, or remove pages.
+3. Check the preview. Use the right panel to change the paper size, margins, scaling, alignment, contrast, and page cut marks.
+4. Click **▶** to print. The button changes to **⏸** during a job and back to **▶** after pausing. To cancel the job, click **■** and confirm.
+
+## Printing options
+
+- **Single pass.** Prints without an initial reverse feed and adjusts how quickly it sends each section based on how much black it contains.
+- **Double pass.** Prints twice in short sections on the selected page. Use it when you need darker output and the paper can move backward without folding.
+- **Estimated progress.** The blue line approximates the print position. After pausing, the paper may keep moving until the current section finishes.
+- **Manual paper feed.** While idle, feed out 5 mm or feed in 15 mm after confirming.
+
+F12 Print is a personal project independent of Rongta. The installer is free to download and use. Third-party components have their own licenses, included in the installer.
