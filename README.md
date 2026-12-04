@@ -31,6 +31,8 @@ The app starts in English by default. Click the **gear icon** in the top bar to 
 
 ## Printing options
 
+Factory settings fit the document to the printable area, center it on the page, use 0 mm margins, and enable page start and end marks.
+
 - **Single pass.** Prints without an initial reverse feed and adjusts how quickly it sends each section based on how much black it contains.
 - **Double pass.** Prints twice in short sections on the selected page. Use it when you need darker output and the paper can move backward without folding.
 - **Estimated progress.** The blue line approximates the print position. After pausing, the paper may keep moving until the current section finishes.

@@ -31,6 +31,8 @@ La app abre en inglés por defecto. Pulsa el engranaje de la cabecera y elige **
 
 ## Al imprimir
 
+La configuración de fábrica ajusta el documento al área imprimible, lo centra, usa un margen de 0 mm y activa las marcas de inicio y fin de página.
+
 - **Impresión simple.** Imprime sin el retroceso inicial, con un ritmo adaptado a la cantidad de negro de cada tramo.
 - **Remarcado por página.** Da dos pasadas por tramos. Actívalo solo cuando necesitas reforzar el negro y el papel está plano y tiene espacio para retroceder.
 - **Progreso estimado.** La línea azul aproxima el avance. Al pausar, puede seguir saliendo papel mientras termina el tramo en curso.
