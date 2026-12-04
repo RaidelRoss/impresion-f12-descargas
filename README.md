@@ -1,8 +1,8 @@
-# F12 Print
+# F12 Print for Rongta F12 on Windows
 
 [Leer en español](README.es.md)
 
-Free Windows app for printing **PDF, PNG, and JPG** on the **Rongta F12 over USB**. Combine multiple files into a single print job, decide which pages to print, and adjust how they look on thermal paper.
+Free Windows app for printing **PDF, PNG, and JPG** on the **Rongta F12 USB thermal printer**. Combine multiple files into a single print job, decide which pages to print, and adjust how they look on thermal paper.
 
 **[Download F12 Print for Windows](https://github.com/RaidelRoss/impresion-f12-descargas/releases/latest)**
 

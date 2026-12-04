@@ -1,8 +1,8 @@
-# Impresión F12
+# F12 Print para Rongta F12 en Windows
 
 [Read in English](README.md)
 
-Aplicación gratuita para imprimir **PDF, PNG y JPG** en la **Rongta F12 por USB** desde Windows. Permite reunir varios archivos en un solo trabajo, decidir qué páginas imprimir y ajustar cómo saldrán en el papel térmico.
+Aplicación gratuita para imprimir **PDF, PNG y JPG** en la **impresora térmica Rongta F12 por USB** desde Windows. Permite reunir varios archivos en un solo trabajo, decidir qué páginas imprimir y ajustar cómo saldrán en el papel térmico.
 
 **[Descargar Impresión F12 para Windows](https://github.com/RaidelRoss/impresion-f12-descargas/releases/latest)**
 
