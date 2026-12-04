@@ -12,7 +12,7 @@ En la sección **Assets** de la versión, descarga el archivo **ImpresionF12-Set
 
 - Windows 10 versión 2004 o posterior, o Windows 11. El instalador es para Windows de 64 bits (x64).
 - Rongta F12 conectada por USB y con papel térmico cargado. La compatibilidad comprobada es con este modelo por USB.
-- Controlador de Windows de Rongta. Busca **A4 Portable Printer Driver (Windows)**, que incluye la F12, en la [página del fabricante](https://www.rongtatech.com/es/driver-download/2/). En Windows, la cola de la impresora debe aparecer como **F12 Printer**.
+- Controlador de Windows de Rongta. Busca **Controlador de impresora portátil A4 (Windows)**, que incluye la F12, en la [página del fabricante](https://www.rongtatech.com/es/driver-download/2/). En Windows, la cola de la impresora debe aparecer como **F12 Printer**.
 
 El instalador incorpora el runtime de .NET y prepara Microsoft Edge WebView2 si hace falta. Para instalar WebView2 puede necesitar conexión a Internet. El instalador de Impresión F12 carece de firma digital y Windows puede mostrar un aviso de SmartScreen. Cada release incluye la suma SHA-256 del archivo.
 
