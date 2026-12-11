@@ -24,7 +24,7 @@ The app starts in English by default. Click the **gear icon** in the top bar to 
 
 ## First print
 
-1. Install the Rongta driver and open F12 Print. Use the USB cable or pair the F12 in Windows Bluetooth settings. The top bar shows **Rongta F12 · USB** or **Rongta F12 · Bluetooth**. If both are available, F12 Print uses USB.
+1. Install the Rongta driver and open F12 Print. Use the USB cable or pair the F12 in Windows Bluetooth settings. The top bar shows **Rongta F12 · USB** over USB. With Bluetooth, it shows **Bluetooth paired** while idle and a green indicator when the link is active. The app opens the link automatically when you print or move the paper. If both connections are available, F12 Print uses USB.
 2. Drag a PDF or image into the window. Use the left panel to add files and reorder, select, or remove pages.
 3. Check the preview. Use the right panel to change the paper size, margins, scaling, alignment, contrast, and page cut marks.
 4. Click **▶** to print. The button changes to **⏸** during a job and back to **▶** after pausing. To cancel the job, click **■** and confirm.

@@ -24,7 +24,7 @@ La app abre en inglés por defecto. Pulsa el engranaje de la cabecera y elige **
 
 ## Primer trabajo
 
-1. Instala el controlador y abre Impresión F12. Conecta el cable USB o empareja la F12 desde la configuración de Bluetooth de Windows. La cabecera indica **Rongta F12 · USB** o **Rongta F12 · Bluetooth**. Si ambas conexiones están disponibles, la app usa USB.
+1. Instala el controlador y abre Impresión F12. Conecta el cable USB o empareja la F12 desde la configuración de Bluetooth de Windows. La cabecera indica **Rongta F12 · USB** cuando usas el cable. Por Bluetooth, muestra **Bluetooth emparejado** en reposo y un indicador verde cuando el enlace está activo. La app abre el enlace al imprimir o mover el papel. Si ambas conexiones están disponibles, usa USB.
 2. Arrastra un PDF o una imagen a la ventana. Desde el panel izquierdo puedes añadir archivos, ordenar páginas, excluirlas o quitarlas.
 3. Revisa la vista previa. Desde el panel derecho puedes ajustar el papel, los márgenes, la escala, la alineación, el contraste y las marcas de corte.
 4. Pulsa **▶** para imprimir. Durante el trabajo el botón cambia a **⏸**. Vuelve a pulsar **▶** para reanudar, o pulsa **■** y confirma si quieres detenerlo.
