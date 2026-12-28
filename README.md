@@ -18,7 +18,9 @@ Under **Assets**, download **ImpresionF12-Setup-…-x64.exe**.
 
 The installer includes the .NET runtime and installs Microsoft Edge WebView2 if needed. WebView2 setup may require an internet connection. The app installer is unsigned, so Windows may show a SmartScreen warning. Each release includes a SHA-256 checksum.
 
-## Language
+## Version and language
+
+The top bar shows the installed version next to the app name.
 
 The app starts in English by default. Click the **gear icon** in the top bar to switch between **English** and **Español**. The app remembers your choice.
 

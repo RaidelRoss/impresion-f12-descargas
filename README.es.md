@@ -18,7 +18,9 @@ En la sección **Assets** de la versión, descarga el archivo **ImpresionF12-Set
 
 El instalador incorpora el runtime de .NET y prepara Microsoft Edge WebView2 si hace falta. Para instalar WebView2 puede necesitar conexión a Internet. El instalador de Impresión F12 carece de firma digital y Windows puede mostrar un aviso de SmartScreen. Cada release incluye la suma SHA-256 del archivo.
 
-## Idioma
+## Versión e idioma
+
+La barra superior muestra la versión instalada junto al nombre de la aplicación.
 
 La app abre en inglés por defecto. Pulsa el engranaje de la cabecera y elige **Español**. La app recuerda tu elección.
 
