@@ -33,7 +33,7 @@ La app abre en inglés por defecto. Pulsa el engranaje de la cabecera y elige **
 
 ## Al imprimir
 
-La configuración de fábrica ajusta el documento al área imprimible, lo centra, usa un margen de 0 mm y activa las marcas de corte. Una sola línea discontinua separa las hojas consecutivas, incluidas las copias. Las marcas exteriores indican dónde empieza y termina el trabajo.
+La configuración de fábrica ajusta el documento al área imprimible, lo centra, usa un margen de 0 mm y activa las marcas de corte. Una sola línea discontinua separa las hojas y las copias. La distancia entre cortes se mantiene igual que en la primera hoja. Con las marcas activadas, la impresora solo avanza el papel extra para cortar al final del trabajo.
 
 - **Impresión simple.** Imprime sin el retroceso inicial, con un ritmo adaptado a la cantidad de negro de cada tramo. Por Bluetooth, agrupa los datos de cada tramo y reduce la espera entre tramos.
 - **Remarcado por página.** Da dos pasadas por tramos. Actívalo solo cuando necesitas reforzar el negro y el papel está plano y tiene espacio para retroceder.
