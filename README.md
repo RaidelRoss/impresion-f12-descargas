@@ -31,7 +31,7 @@ The app starts in English by default. Click the **gear icon** in the top bar to 
 
 ## Printing options
 
-Factory settings fit the document to the printable area, center it on the page, use 0 mm margins, and enable page start and end marks.
+Factory settings fit the document to the printable area, center it on the page, use 0 mm margins, and enable cut marks. A single dotted line separates consecutive pages, including copies. The first and last marks show where the print job starts and ends.
 
 - **Single pass.** Prints without an initial reverse feed and adjusts how quickly it sends each section based on how much black it contains. Over Bluetooth, it groups the data for each section and reduces the wait between sections.
 - **Double pass.** Prints twice in short sections on the selected page. Use it when you need darker output and the paper can move backward without folding.
